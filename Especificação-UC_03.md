@@ -3,11 +3,11 @@
 | Atores | Aluno |
 | Prioridade | Opcional |
 | Função | Realizar reserva do livro |
-| Pré-Condições | Aluno deve estar logado no sistema |
+| Pré-Condições | Aluno deve selecionar um livro|
 | Pós-Condições | Livro reservado com sucesso |
 ***
 ## <strong>Fluxo Principal</strong>
-*  
+*  Aluno preenche o formulário [FS001]
 *  
 *  
 ***
@@ -15,10 +15,8 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
-*  Aluno não está matriculado na FEI
-*  Aluno já está cadastrado no sistema 
-*  Aluno digita o RA incorreto
-
+*  
+*  
 
 
 
