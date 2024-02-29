@@ -5,5 +5,5 @@
 | Prioridade | Essencial |
 | Pré-Condições | O aluno deve estar matriculado na FEI |
 | Pós-Condições | Aluno cadastrado com sucesso |
-| Fluxo Principal | *Aluno solicita cadastro *teste |
-                  |*teste
+| Fluxo Principal | *Aluno solicita cadastro /n *teste |
+
