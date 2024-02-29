@@ -17,4 +17,5 @@ Não há fluxo alternativo.
 ## <strong>Fluxo de Exceção [FS001]</strong>
 * Aluno insere as credenciais incorretas
 * Sistema não encontra cadastro
+* Falha no sistema
 
