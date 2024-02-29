@@ -1,10 +1,10 @@
-|  | CDU02 - Logar |
+|  | UC_02 - Logar |
 | --- | --- |
 | Atores | Aluno |
 | Prioridade | Essencial |
 | Função | Realizar login no sistema  |
 | Pré-Condições | Aluno deve estar cadastro no sistema |
-| Pós-Condições |  |
+| Pós-Condições | Login realizado com sucesso  |
 ***
 ## <strong>Fluxo Principal</strong>
 1. Cliente clica em Logar;
