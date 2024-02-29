@@ -1,6 +1,9 @@
-|  | UC_01 - Cadastro |
+|  | UC_01 - Cadastrar Aluno |
 | --- | --- |
-| Atores | Cliente |
-| Função | Usuário inserir suas informações que são solicitadas no aba de cadastro, para que tenha acesso total do sistema e para que o consultor tenha as informações necessárias para todo o processo do pedido do cliente. |
-| Pré-Condições | O cliente necessita estar na aba de cadastro do aplicativo ou site |
-| Pós-Condições | As informações são salvas no banco de dados da AlexaHome Solutions. |
+| Atores | Funcionário, Aluno |
+| Função | Cadastrar aluno no Sistema da Biblioteca. |
+| Prioridade | Essencial |
+| Pré-Condições | O aluno deve estar matriculado na FEI |
+| Pós-Condições | Aluno cadastrado com sucesso |
+| Fluxo Principal | *Aluno solicita cadastro  
+* teste|
