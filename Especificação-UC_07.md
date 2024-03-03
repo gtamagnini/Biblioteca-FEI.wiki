@@ -1,7 +1,7 @@
-|  | UC_07 - Sem título |
+|  | UC_07 - Pagar Multa |
 | --- | --- |
-| Atores | escrever |
-| Prioridade | escrever |
+| Atores | Aluno |
+| Prioridade | Opcional |
 | Função | escrever |
 | Pré-Condições |escrever|
 | Pós-Condições |escrever|
