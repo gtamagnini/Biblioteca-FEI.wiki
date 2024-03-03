@@ -1,7 +1,7 @@
-|  | UC_06 - Sem título |
+|  | UC_06 - Devolver Livro |
 | --- | --- |
-| Atores | escrever |
-| Prioridade | escrever |
+| Atores | Aluno |
+| Prioridade | Essencial |
 | Função | escrever |
 | Pré-Condições |escrever|
 | Pós-Condições |escrever|
