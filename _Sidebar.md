@@ -3,3 +3,11 @@
 + [🏷️Especificação UC_02 | Logar](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_02)
 
 + [🏷️Especificação UC_03 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
+
++ [🏷️Especificação UC_04 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
+
++ [🏷️Especificação UC_05 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
+
++ [🏷️Especificação UC_06 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
+
++ [🏷️Especificação UC_07 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
