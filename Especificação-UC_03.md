@@ -16,7 +16,7 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
 *  Aluno informa credenciais incorretas
-*  O livro está em acervo
+*  **O livro já está em acervo **
 
 
 
