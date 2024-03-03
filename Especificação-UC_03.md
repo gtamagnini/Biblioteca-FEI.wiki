@@ -7,16 +7,16 @@
 | Pós-Condições | Livro reservado com sucesso |
 ***
 ## <strong>Fluxo Principal</strong>
-*  Aluno preenche o formulário [FS001]
-*  
-*  
+*  Aluno preenche o formulário 
+*  Aluno confirma a reserva [FS001]
+*  Sistema valida as informações 
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
-*  
-*  
+*  Aluno informa credenciais incorretas
+*  O livro está em acervo
 
 
 
