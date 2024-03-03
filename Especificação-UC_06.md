@@ -2,9 +2,9 @@
 | --- | --- |
 | Atores | Aluno |
 | Prioridade | Essencial |
-| Função | escrever |
-| Pré-Condições |escrever|
-| Pós-Condições |escrever|
+| Função | Devolver o livro alugado |
+| Pré-Condições | Livro estar alugado |
+| Pós-Condições | Livro não estará mais em posse|
 ***
 ## <strong>Fluxo Principal</strong>
 *  
