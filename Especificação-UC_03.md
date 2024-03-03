@@ -14,8 +14,8 @@
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
-## <strong>Fluxo de Exceção [FS001]</strong>
-*  Aluno informa credenciais incorretas
+## <strong>Fluxo de Exceção</strong>
+*  Aluno informa credenciais incorretas [FS001]
 *  **O livro já está em acervo **
 
 
