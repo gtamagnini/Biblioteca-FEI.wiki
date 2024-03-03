@@ -8,8 +8,6 @@
 ***
 ## <strong>Fluxo Principal</strong>
 *  Escolher o livro que deseja renovar [FS001]
-*  
-*  
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
