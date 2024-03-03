@@ -6,8 +6,8 @@
 
 + [🏷️Especificação UC_04 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_04)
 
-+ [🏷️Especificação UC_05 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
++ [🏷️Especificação UC_05 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_05)
 
-+ [🏷️Especificação UC_06 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
++ [🏷️Especificação UC_06 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
 
-+ [🏷️Especificação UC_07 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
++ [🏷️Especificação UC_07 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
