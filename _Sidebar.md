@@ -10,4 +10,4 @@
 
 + [🏷️Especificação UC_06 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_06)
 
-+ [🏷️Especificação UC_07 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
++ [🏷️Especificação UC_07 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_07)
