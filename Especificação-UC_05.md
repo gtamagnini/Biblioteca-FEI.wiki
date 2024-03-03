@@ -1,13 +1,13 @@
 |  | UC_05 - Renovar Empréstimo |
 | --- | --- |
-| Atores | escrever |
-| Prioridade | escrever |
-| Função | escrever |
-| Pré-Condições |escrever|
-| Pós-Condições |escrever|
+| Atores | Aluno |
+| Prioridade | Opcional |
+| Função | Renovar empréstimo do livro |
+| Pré-Condições |Estar com o livro alugado|
+| Pós-Condições |Continuar com o livro por mais tempo|
 ***
 ## <strong>Fluxo Principal</strong>
-*  
+*  Escolher o livro que deseja renovar [FS001]
 *  
 *  
 ***
@@ -15,8 +15,8 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
-*  
-*  
+*  Aluno estar em débito com a biblioteca
+*  Não ter livro alugado
 
 
 
