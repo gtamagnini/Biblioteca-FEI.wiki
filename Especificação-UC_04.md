@@ -1,9 +1,9 @@
-|  | UC_04 - Sem título |
+|  | UC_04 - Pesquisar Livro |
 | --- | --- |
-| Atores | escrever |
-| Prioridade | escrever |
-| Função | escrever |
-| Pré-Condições |escrever|
+| Atores | Aluno |
+| Prioridade | Opcional |
+| Função | Pesquisar livro para reserva |
+| Pré-Condições |Entrar no site da Biblioteca|
 | Pós-Condições |escrever|
 ***
 ## <strong>Fluxo Principal</strong>
