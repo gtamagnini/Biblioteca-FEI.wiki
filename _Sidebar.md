@@ -5,6 +5,5 @@
 + [🏷️Especificação UC_03 | Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_03)
 + [🏷️Especificação UC_04 | Pesquisar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_04)
 + [🏷️Especificação UC_05 | Renovar Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_05)
-+ [🏷️Especificação UC_06 | Devolver Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_06)
-+ [🏷️Especificação UC_07 | Escrever](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_07)
++ [🏷️Especificação UC_06 | Pagar Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_07)
 ***
