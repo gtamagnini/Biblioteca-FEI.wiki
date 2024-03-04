@@ -1,4 +1,4 @@
-|  | UC_06 - Emprestar Livro |
+|  | UC_07 - Emprestar Livro |
 | --- | --- |
 | Atores | Funcionário |
 | Prioridade | Essencial |
