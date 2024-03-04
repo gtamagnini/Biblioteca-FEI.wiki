@@ -1,22 +1,21 @@
-|  | UC_06 - Pagar Multa |
+|  | UC_06 - Emprestar Livro |
 | --- | --- |
-| Atores | Aluno |
+| Atores | Funcionário |
 | Prioridade | Essencial |
-| Função | Pagar pendências |
-| Pré-Condições | Estar em débito com a biblioteca |
-| Pós-Condições | Aluno está apto para alugar |
+| Função | Emprestar o livro para o aluno |
+| Pré-Condições | Aluno deve requisitar o livro |
+| Pós-Condições | Aluno está apto para levar o livro |
 ***
 ## <strong>Fluxo Principal</strong>
-*  Aluno seleciona a pendência 
-*  Sistema gera boleto [FS001]
-*  Aluno realiza pagamento [FS002]
+*  Funcionário visualiza as pendências do aluno [FS001]
+*  Registrar empréstimo [FS002]
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção</strong>
-*  Sistema não gera o boleto [FS001]
-*  Aluno não consegue realizar o pagamento [FS002]
+*  Aluno possui débito e empréstimo não pode ser registrado [FS001]
+*  Erro ao registrar o empréstimo [FS002]
 
 
 
