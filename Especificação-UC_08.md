@@ -1,21 +1,20 @@
-|  | UC_08 - Cadastrar Aluno |
+|  | UC_08 - Cadastrar Livro|
 | --- | --- |
 | Atores | Funcionário  |
 | Prioridade | Essencial |
-| Função | Realizar cadastro do aluno |
-| Pré-Condições | Aluno estar matriculado na FEI |
-| Pós-Condições | Aluno está apto para acessar a funcionalidades do site|
+| Função | Realizar cadastro do livro|
+| Pré-Condições | Livro estar em boas condições |
+| Pós-Condições | Livro disponível para empréstimo|
 ***
 ## <strong>Fluxo Principal</strong>
-*  Funcionário visualiza as pendências do aluno [FS001]
-*  Registrar empréstimo [FS002]
+*  Funcionário visualiza as informações e o estado do livro [FS001]
+*  Funcionário cadastra livro
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção</strong>
-*  Aluno possui débito e empréstimo não pode ser registrado [FS001]
-*  Erro ao registrar o empréstimo [FS002]
+*  Funcionário percebe que livro não está em perfeitas condições [FS001]
 
 
 
