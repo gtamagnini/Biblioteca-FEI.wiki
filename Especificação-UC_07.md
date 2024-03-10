@@ -3,12 +3,12 @@
 | Atores | Funcionário |
 | Prioridade | Essencial |
 | Função | Emprestar o livro para o aluno |
-| Pré-Condições | Aluno deve requisitar o livro |
+| Pré-Condições | Aluno deve requisitar o empréstimo livro |
 | Pós-Condições | Aluno está apto para levar o livro |
 ***
 ## <strong>Fluxo Principal</strong>
-*  Funcionário visualiza as pendências do aluno [FS001]
-*  Registrar empréstimo [FS002]
+*  Funcionário visualiza as pendências(multas) do aluno [FS001]
+*  Funcionário registra empréstimo [FS002]
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
