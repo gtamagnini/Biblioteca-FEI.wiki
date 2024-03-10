@@ -3,7 +3,7 @@
 | Atores | Aluno |
 | Prioridade | Opcional |
 | Função | Renovar empréstimo do livro |
-| Pré-Condições |Estar com o livro alugado|
+| Pré-Condições |Estar com o livro emprestado|
 | Pós-Condições |Continuar com o livro por mais tempo|
 ***
 ## <strong>Fluxo Principal</strong>
@@ -13,7 +13,7 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
-*  Aluno estar em débito com a biblioteca
+*  Aluno estar em débito(multa) com a biblioteca
 *  Não ter livro alugado
 
 
