@@ -3,7 +3,7 @@
 | Atores | Aluno |
 | Prioridade | Essencial |
 | Função | Realizar login no sistema  |
-| Pré-Condições | Aluno deve estar cadastro no sistema |
+| Pré-Condições | Aluno deve estar cadastrado no sistema |
 | Pós-Condições | Login realizado com sucesso  |
 ***
 ## <strong>Fluxo Principal</strong>
