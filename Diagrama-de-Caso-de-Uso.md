@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/diagrama%20de%20caso%20de%20uso.png)
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20Caso%20de%20Uso.jpg)
