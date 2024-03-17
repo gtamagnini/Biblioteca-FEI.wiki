@@ -17,11 +17,11 @@
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Livro não encontrado
-    Sistema informará que o livro não existe na biblioteca 
+## <strong>Fluxo de Exceção </strong>
+
+* FS001 - Aluno não está matriculado na FEI  
+    Sistema solicitará que o aluno se direcione a secretária 
 
 ***
-
-
 
 
