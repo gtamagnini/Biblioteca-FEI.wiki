@@ -7,7 +7,7 @@
 | Pós-Condições |Visualizar as informações do livro|
 ***
 ## <strong>Fluxo Principal</strong>
-*  Digitar o nome do livro [FS001]
+*  Digitar o nome do livro 
 *  Selecionar o livro
 ***
 ## <strong>Fluxo Alternativo</strong>
@@ -16,7 +16,11 @@
 * Selecionar o livro
 ***
 ## <strong>Fluxo de Exceção</strong>
-*  O livro não existe [FS001]
+
+*  FS001 - O livro não existe 
+   Sistema informará que o livro não existe na biblioteca
+
+***
 
 
 
