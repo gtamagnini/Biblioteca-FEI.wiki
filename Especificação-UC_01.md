@@ -17,8 +17,11 @@ Não há fluxo alternativo
 ## <strong>Fluxo de Exceção [FS001]</strong>
 *  Aluno não está matriculado na FEI
 ***
+Sistema solicitará que o aluno se direcione a secretária
+***
 ## <strong>Fluxo de Exceção [FS002]</strong>
 *  Aluno já está cadastrado no sistema 
+Sistema informará que o aluno já consta cadastro
 ***
 ## <strong>Fluxo de Exceção [FS003]</strong>
 *  Aluno digita o RA incorreto
