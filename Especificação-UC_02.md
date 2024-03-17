@@ -16,13 +16,6 @@ Não há fluxo alternativo.
 ## <strong>Fluxo de Exceção</strong>
 
 * FS001 - Aluno insere as credenciais incorretas 
-    Sistema informará que o login e senha estão incorretos
-
-* FS002 - Cadastro não encontrado
-    Sistema informará que o login não existe 
-  
-* FS003 - Falha no sistema
-    Falha de comunicação entre o banco de dados 
-
+Sistema informará que o login e senha estão incorretos
 ***
 
