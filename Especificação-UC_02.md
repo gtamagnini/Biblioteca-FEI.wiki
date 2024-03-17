@@ -8,14 +8,22 @@
 ***
 ## <strong>Fluxo Principal</strong>
 *  Aluno insere as credenciais 
-*  Sistema autoriza login [FS001]
-
+*  Sistema autoriza login 
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo.
 ***
-## <strong>Fluxo de Exceção [FS001]</strong>
-* Aluno insere as credenciais incorretas
-* Sistema não encontra cadastro
-* Falha no sistema
+## <strong>Fluxo de Exceção</strong>
+## <strong>Fluxo de Exceção </strong>
+
+* FS001 - Aluno insere as credenciais incorretas 
+    Sistema informará que o login e senha estão incorretos
+
+* FS002 - Cadastro não encontrado
+    Sistema informará que o login não existe 
+  
+* FS003 - Falha no sistema
+    Falha de comunicação entre o banco de dados 
+
+***
 
