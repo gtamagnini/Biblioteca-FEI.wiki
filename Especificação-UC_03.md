@@ -20,7 +20,7 @@ Não há fluxo alternativo
     Sistema informará o campo que consta incorreto 
 
 * FS002 - Livro está em acervo  
-    Sistema informará que o aluno já consta cadastro 
+    Verificando
   
 ***
 
