@@ -8,7 +8,7 @@
 ***
 ## <strong>Fluxo Principal</strong>
 *  Aluno solicita cadastro 
-*  Aluno digita o RA [FS001]
+*  Aluno digita o RA
 *  Funcionário verifica matrícula
 ***
 ## <strong>Fluxo Alternativo</strong>
@@ -16,8 +16,14 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
 *  Aluno não está matriculado na FEI
+***
+## <strong>Fluxo de Exceção [FS002]</strong>
 *  Aluno já está cadastrado no sistema 
+***
+## <strong>Fluxo de Exceção [FS003]</strong>
 *  Aluno digita o RA incorreto
+
+
 
 
 
