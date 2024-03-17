@@ -13,13 +13,11 @@
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
-## <strong>Fluxo de Exceção</strong>
-*  Funcionário percebe que livro não está em perfeitas condições [FS001]
 
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno não está matriculado na FEI  
-    Sistema solicitará que o aluno se direcione a secretária 
+* FS001 - Livro já cadastrado
+    Sistema informará que o livro já obtém cadastro
 
 ***
 
