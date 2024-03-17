@@ -17,10 +17,8 @@
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-## <strong>Fluxo de Exceção </strong>
-
 * FS001 - Livro não encontrado  
-    Sistema solicitará que o aluno se direcione a secretária 
+    Sistema informará que o livro não existe na biblioteca 
 
 ***
 
