@@ -15,16 +15,20 @@ Não há fluxo alternativo.
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno digita as credenciais incorretas
-    Sistema informará que o login e senha estão incorretos
+## <strong>Fluxo de Exceção </strong>
 
-* FS002 - Cadastro não encontrado
-    Sistema informará que  usuário não existe
+* FS001 - Aluno digita as credenciais incorretas  
+    Sistema informará que o RA e senha estão incorretos
+
+* FS002 - Aluno já está cadastrado no sistema  
+    Sistema informará que o aluno já consta cadastro 
   
-* FS003 - Falha no sistema
-    Falha de comunicação entre o banco de dados
+* FS003 - Aluno digita o RA incorreto  
+    Sistema informará que a credencial está incorreta
 
 ***
+
+
 
 
 
