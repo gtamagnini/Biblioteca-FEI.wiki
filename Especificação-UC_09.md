@@ -18,8 +18,8 @@ Não há fluxo alternativo
 * FS001 - Devolução incorreta  
     Sistema informará que o livro está incorreto
 
-* FS002 - Aluno já está cadastrado no sistema  
-    Sistema informará que o aluno já consta cadastro 
+* FS002 - Falha ao registrar a devolução  
+    Sistema não encontra livro alugado  
 
 ***
 
