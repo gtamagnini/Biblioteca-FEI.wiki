@@ -20,12 +20,14 @@ Não há fluxo alternativo
 | --- | --- |
 |  | Sistema solicitará que o aluno se direcione a secretária |
 
-## <strong>Fluxo de Exceção [FS002]</strong>
-*  Aluno já está cadastrado no sistema 
-Sistema informará que o aluno já consta cadastro
+|  | FS002 - Aluno já está cadastrdo no sistema  |
+| --- | --- |
+|  | Sistema informará que o aluno já consta cadastro |
+
+|  | FS003 - Aluno digita o RA incorreto  |
+| --- | --- |
+|  | Sistema informará que a credencial digitada está incorreta |
 ***
-## <strong>Fluxo de Exceção [FS003]</strong>
-*  Aluno digita o RA incorreto
 
 
 
