@@ -20,8 +20,8 @@ Não há fluxo alternativo.
 * FS001 - Aluno digita as credenciais incorretas  
     Sistema informará que o RA e senha estão incorretos
 
-* FS002 - Aluno já está cadastrado no sistema  
-    Sistema informará que o aluno já consta cadastro 
+* FS002 - Aluno não enconrado  
+    Sistema informará que o aluno não existe 
   
 * FS003 - Falha no sistema  
     Falha de comunicação entre o banco de dados
