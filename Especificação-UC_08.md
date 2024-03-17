@@ -20,6 +20,11 @@ Não há fluxo alternativo
     Sistema informará que o livro já obtém cadastro
 
 ***
+## <strong>Fluxo de Exceção </strong>
+
+* FS001 - Aluno não está matriculado na FEI  
+    Sistema solicitará que o aluno se direcione a secretária 
 
 
 
+***
