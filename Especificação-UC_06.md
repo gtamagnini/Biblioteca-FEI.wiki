@@ -18,19 +18,15 @@ Não há fluxo alternativo
 ## <strong>Fluxo de Exceção</strong>
 
 * FS001 - Falha ao gerar boleto  
-    Falha de comunicação entre o Banco e o sistema da biblioteca 
-
-* FS002 - Aluno já está cadastrado no sistema  
-    Sistema informará que o aluno já consta cadastro 
+    Falha na geração do boleto entre o Banco e o sistema da biblioteca 
   
-* FS003 - Aluno digita o RA incorreto  
-    Sistema informará que a credencial está incorreta
+* FS002 - API não processa o pagamento  
+    Sistema não encontra o pagamento já realizado
 
 ***
 
-*  Sistema não gera o boleto [FS001]
-*  Aluno não consegue realizar o pagamento [FS002]
-*  API não processa o pagamento [FS003]
+
+
 
 
 
