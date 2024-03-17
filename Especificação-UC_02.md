@@ -14,7 +14,6 @@
 Não há fluxo alternativo.
 ***
 ## <strong>Fluxo de Exceção</strong>
-## <strong>Fluxo de Exceção </strong>
 
 * FS001 - Aluno insere as credenciais incorretas 
     Sistema informará que o login e senha estão incorretos
