@@ -19,11 +19,11 @@ Não há fluxo alternativo
 * FS001 - Aluno não está matriculado na FEI  
     Sistema solicitará que o aluno se direcione a secretária 
 
-* FS002 - Aluno já está cadastrdo no sistema  
+* FS002 - Aluno já está cadastrado no sistema  
     Sistema informará que o aluno já consta cadastro 
   
 * FS003 - Aluno digita o RA incorreto  
-    Sistema informará que a credencial digitada está incorreta 
+    Sistema informará que a credencial está incorreta
 
 ***
 
