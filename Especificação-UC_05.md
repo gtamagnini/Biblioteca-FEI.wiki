@@ -13,7 +13,7 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção [FS001]</strong>
-*  Aluno estar em débito(multa) com a biblioteca
+*  Aluno estar em débito (multa) com a biblioteca
 *  Não ter livro alugado
 ***
 ## <strong>Fluxo de Exceção </strong>
