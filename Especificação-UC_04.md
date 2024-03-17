@@ -15,10 +15,10 @@
 * Digitar o nome do livro
 * Selecionar o livro
 ***
-## <strong>Fluxo de Exceção</strong>
+## <strong>Fluxo de Exceção </strong>
 
-*  FS001 - O livro não existe 
-   Sistema informará que o livro não existe na biblioteca
+* FS001 - Livro não encontrado
+    Sistema informará que o livro não existe na biblioteca 
 
 ***
 
