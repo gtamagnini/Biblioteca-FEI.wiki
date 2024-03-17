@@ -20,7 +20,7 @@ Não há fluxo alternativo.
 * FS001 - Aluno digita as credenciais incorretas  
     Sistema informará que o RA e senha estão incorretos
 
-* FS002 - Aluno não enconrado  
+* FS002 - Aluno não encontrado  
     Sistema informará que o aluno não existe 
   
 * FS003 - Falha no sistema  
