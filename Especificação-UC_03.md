@@ -17,14 +17,11 @@ Não há fluxo alternativo
 ## <strong>Fluxo de Exceção </strong>
 
 * FS001 - Aluno preenche o formulário incorretamente  
-    Sistema solicitará que o aluno se direcione a secretária 
+    Sistema informará o campo que consta incorreto 
 
-* FS002 - Aluno já está cadastrado no sistema  
+* FS002 - Livro está em acervo  
     Sistema informará que o aluno já consta cadastro 
   
-* FS003 - Aluno digita o RA incorreto  
-    Sistema informará que a credencial está incorreta
-
 ***
 
 
