@@ -13,9 +13,17 @@
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo.
 ***
-## <strong>Fluxo de Exceção</strong>
+## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno insere as credenciais incorretas 
-Sistema informará que o login e senha estão incorretos
+* FS001 - Aluno não está matriculado na FEI  
+    Sistema solicitará que o aluno se direcione a secretária 
+
+* FS002 - Aluno já está cadastrado no sistema  
+    Sistema informará que o aluno já consta cadastro 
+  
+* FS003 - Aluno digita o RA incorreto  
+    Sistema informará que a credencial está incorreta
+
 ***
+
 
