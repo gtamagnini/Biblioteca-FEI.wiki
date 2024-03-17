@@ -13,18 +13,9 @@
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
-
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Livro já cadastrado
-    Sistema informará que o livro já obtém cadastro
-
-***
-## <strong>Fluxo de Exceção </strong>
-
-* FS001 - Aluno não está matriculado na FEI  
-    Sistema solicitará que o aluno se direcione a secretária 
-
-
+* FS001 - Livro já cadastrado 
+    Sistema informará que o livro ja possui cadastro
 
 ***
