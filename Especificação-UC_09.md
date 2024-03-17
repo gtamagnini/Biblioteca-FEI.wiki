@@ -15,13 +15,8 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção</strong>
-*  Funcionário percebe que o livro devolvido não coincide com o emprestado [FS001]
-*  Funcionário percebe que livro não está em perfeitas condições [FS002]
-
-## <strong>Fluxo de Exceção </strong>
-
-* FS001 - Aluno não está matriculado na FEI  
-    Sistema solicitará que o aluno se direcione a secretária 
+* FS001 - Devolução incorreta  
+    Sistema informará que o livro está incorreto
 
 * FS002 - Aluno já está cadastrado no sistema  
     Sistema informará que o aluno já consta cadastro 
