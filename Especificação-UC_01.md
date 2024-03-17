@@ -16,9 +16,9 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-| FS001 - Aluno não está matriculado na FEI  |
+|  | FS001 - Aluno não está matriculado na FEI  |
 | --- | --- |
-| Sistema solicitará que o aluno se direcione a secretária |
+|  | Sistema solicitará que o aluno se direcione a secretária |
 
 ## <strong>Fluxo de Exceção [FS002]</strong>
 *  Aluno já está cadastrado no sistema 
