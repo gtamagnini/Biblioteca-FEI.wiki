@@ -17,8 +17,8 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção</strong>
 
-* FS001 - Aluno não está matriculado na FEI  
-    Sistema solicitará que o aluno se direcione a secretária 
+* FS001 - Falha ao gerar boleto  
+    Falha de comunicação entre o Banco e o sistema da biblioteca 
 
 * FS002 - Aluno já está cadastrado no sistema  
     Sistema informará que o aluno já consta cadastro 
