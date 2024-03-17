@@ -14,16 +14,17 @@
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
 ***
-## <strong>Fluxo de Exceção</strong>
-*  Aluno informa credenciais incorretas [FS001]
-*  **O livro já está em acervo **
 
-* FS001 - Aluno preenche o formulário incorretamente
+## <strong>Fluxo de Exceção </strong>
+
+* FS001 - Aluno não está matriculado na FEI  
     Sistema solicitará que o aluno se direcione a secretária 
 
-* FS002 - Livro já está em acervo
+* FS002 - Aluno já está cadastrado no sistema  
     Sistema informará que o aluno já consta cadastro 
-
+  
+* FS003 - Aluno digita o RA incorreto  
+    Sistema informará que a credencial está incorreta
 
 ***
 
