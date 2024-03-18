@@ -15,11 +15,12 @@
 Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção</strong>
-* FS001 - Devolução incorreta  
-    Sistema informará que o livro está incorreto
 
-* FS002 - Falha ao registrar a devolução  
-    Sistema não encontra livro alugado  
+#### FS001 - Devolução incorreta  
+* Sistema informará que o livro está incorreto
+
+#### FS002 - Falha ao registrar a devolução  
+* Sistema não encontra livro alugado  
 
 ***
 
