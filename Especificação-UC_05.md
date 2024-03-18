@@ -18,11 +18,11 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno está em débio (multa) com a biblioteca  
-    Sistema não permitirá que prossiga com a renovação 
+####FS001 - Aluno está em débito (multa) com a biblioteca  
+* Sistema não permitirá que prossiga com a renovação 
 
-* FS002 - Nã há livro alugado  
-    Sistema informará que o aluno não possui nenhum livro alugado 
+####FS002 - Não há livro alugado  
+* Sistema informará que o aluno não possui nenhum livro alugado 
   
 ***
 
