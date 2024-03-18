@@ -19,11 +19,11 @@ Não há fluxo alternativo
 
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno possui débito e empréstimo não pode ser registrado  
-    Sistema não permitirá que o aluno conclua o empréstimo do livro e informará sobre a pendência 
+#### FS001 - Aluno possui débito e empréstimo não pode ser registrado  
+* Sistema não permitirá que o aluno conclua o empréstimo do livro e informará sobre a pendência 
 
-* FS002 - Erro ao registrar o empréstimo  
-    Falha no sistema após concluir o empréstimo
+#### FS002 - Erro ao registrar o empréstimo  
+* Falha no sistema após concluir o empréstimo
 
 ***
 
