@@ -19,8 +19,9 @@ Não há fluxo alternativo
 * FS001 - Aluno preenche o formulário incorretamente  
     Sistema informará o campo que consta incorreto 
 
+
 * FS002 - Livro está em acervo  
-    Verificando
+    Sistema informa quando o livro será devolvido pelo outro aluno
   
 ***
 
