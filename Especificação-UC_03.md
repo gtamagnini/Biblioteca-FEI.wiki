@@ -16,12 +16,12 @@ Não há fluxo alternativo
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Aluno preenche o formulário incorretamente  
-    Sistema informará o campo que consta incorreto 
+#### FS001 - Aluno preenche o formulário incorretamente  
+* Sistema informará o campo que consta incorreto 
 
 
-* FS002 - Livro está em acervo  
-    Sistema informa quando o livro será devolvido pelo outro aluno
+#### FS002 - Livro está em acervo  
+* Sistema informa quando o livro será devolvido pelo outro aluno
   
 ***
 
