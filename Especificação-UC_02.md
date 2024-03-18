@@ -18,13 +18,13 @@ Não há fluxo alternativo.
 ## <strong>Fluxo de Exceção </strong>
 
 #### FS001 - Aluno digita as credenciais incorretas  
-    * Sistema informará que o RA e senha estão incorretos
+* Sistema informará que o RA e senha estão incorretos
 
 #### FS002 - Aluno não encontrado  
-    * Sistema informará que o aluno não existe 
+* Sistema informará que o aluno não existe 
   
 #### FS003 - Falha no sistema  
-    * Falha de comunicação entre o banco de dados
+* Falha de comunicação entre o banco de dados
 
 ***
 
