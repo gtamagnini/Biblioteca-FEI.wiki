@@ -17,8 +17,8 @@
 ***
 ## <strong>Fluxo de Exceção </strong>
 
-* FS001 - Livro não encontrado  
-    Sistema informará que o livro não existe na biblioteca 
+#### FS001 - Livro não encontrado  
+* Sistema informará que o livro não existe na biblioteca 
 
 ***
 
