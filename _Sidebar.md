@@ -14,3 +14,4 @@
 ***
 + [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
++ [Diagrama de Sequência ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Sequ%C3%AAncia)
