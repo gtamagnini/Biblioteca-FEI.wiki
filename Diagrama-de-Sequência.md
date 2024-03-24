@@ -1,0 +1,1 @@
+abertura de pagina
