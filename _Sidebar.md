@@ -22,7 +22,7 @@
 + [📑Sequência UC_04 - Pesquisar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_04-%E2%80%90-Pesquisar-Livro)
 + [📑Sequência UC_05 - Renovar Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_05-%E2%80%90-Renovar-Empr%C3%A9stimo)
 + [📑Sequência UC_06 - Pagar Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_06-%E2%80%90-Pagar-Multa)
-+ [📑Sequência UC_07 - Emprestar Livro]()
++ [📑Sequência UC_07 - Emprestar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_07-%E2%80%90-Emrprestar-Livro)
 + [📑Sequência UC_08 - Cadastrar Livro]()
 + [📑Sequência UC_09 - Devolver Livro]()
 ***
