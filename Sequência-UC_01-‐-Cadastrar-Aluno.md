@@ -1,1 +1,1 @@
-imagem
+(https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20sequ%C3%AAncia%20Caso%201%20Cadastro%20(3)%20(1).png)
