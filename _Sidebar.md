@@ -14,8 +14,15 @@
 ***
 + [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
-+ [📑 **Diagrama de Sequência **]
++ [📑 Diagrama de Sequência ]
 
 + [📑Sequência UC_01 - Cadastrar Aluno](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
-
++ [📑Sequência UC_02 - Logar]()
++ [📑Sequência UC_03 - Reservar Livro]()
++ [📑Sequência UC_04 - Pesquisar Livro]()
++ [📑Sequência UC_05 - Renovar Empréstimo]()
++ [📑Sequência UC_06 - Pagar Multa]()
++ [📑Sequência UC_07 - Emprestar Livro]()
++ [📑Sequência UC_08 - Cadastrar Livro]()
++ [📑Sequência UC_09 - Devolver Livro]()
 ***
