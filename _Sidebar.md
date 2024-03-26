@@ -19,7 +19,7 @@
 + [📑Sequência UC_01 - Cadastrar Aluno](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 + [📑Sequência UC_02 - Logar](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_02-%E2%80%90-Logar)
 + [📑Sequência UC_03 - Reservar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_03-%E2%80%90-Reservar-Livro)
-+ [📑Sequência UC_04 - Pesquisar Livro]()
++ [📑Sequência UC_04 - Pesquisar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_04-%E2%80%90-Pesquisar-Livro)
 + [📑Sequência UC_05 - Renovar Empréstimo]()
 + [📑Sequência UC_06 - Pagar Multa]()
 + [📑Sequência UC_07 - Emprestar Livro]()
