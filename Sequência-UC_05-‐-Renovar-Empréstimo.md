@@ -1,1 +1,1 @@
-imagem
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama_de_Sequencia_Renovar_Emprestimo.jpeg)
