@@ -8,7 +8,7 @@
 + [🏷️Especificação UC_04 | Pesquisar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_04)
 + [🏷️Especificação UC_05 | Renovar Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_05)
 + [🏷️Especificação UC_06 | Pagar Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_06)
-+ [🏷️Especificação UC_07 | Emprestar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_07)
++ [🏷️Especificação UC_07 | Emprestar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_07-%E2%80%90-Emprestar-Livro)
 + [🏷️Especificação UC_08 | Cadastrar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_08)
 + [🏷️Especificação UC_09 | Devolver Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_09)
 ***
