@@ -1,1 +1,1 @@
-imagem
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20Sequencia%20-%20Pagar%20multa.jpeg)
