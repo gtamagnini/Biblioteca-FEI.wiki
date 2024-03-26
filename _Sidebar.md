@@ -14,5 +14,7 @@
 ***
 + [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
-+ [📑Diagrama de Sequência ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Sequ%C3%AAncia)
++ [📑Diagrama de Sequência ]
++ [Sequência UC_01 - Cadastrar Aluno](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20sequ%C3%AAncia%20Caso%201%20Cadastro%20(3)%20(1).png)
+
 ***
