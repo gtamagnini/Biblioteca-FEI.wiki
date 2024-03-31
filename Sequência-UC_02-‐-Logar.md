@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20sequ%C3%AAncia%20Caso%202%20Logar%20(1).png)
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/UC_02%20-%20Diagrama%20de%20Sequencia.jpeg)
