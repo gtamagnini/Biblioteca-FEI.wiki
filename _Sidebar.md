@@ -27,4 +27,5 @@
 + [📑Sequência UC_09 - Devolver Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_09-%E2%80%90-Devolver-Livro)
 ***
    📎 Diagrama de Estado
++ [📎Diagrama de Estado - Aluno]
 
