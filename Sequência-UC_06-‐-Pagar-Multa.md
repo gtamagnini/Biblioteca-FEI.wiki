@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20Sequencia%20-%20Pagar%20multa.jpeg)
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/UC_06%20-%20Diagrama%20de%20Sequ%C3%AAncia.jpeg)
