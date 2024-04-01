@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20Sequencia%20-%20Emprestar%20Livro.jpeg)
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/UC_07%20-%20Diagrama%20de%20Sequ%C3%AAncia.jpeg)
