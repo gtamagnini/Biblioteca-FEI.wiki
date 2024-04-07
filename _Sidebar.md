@@ -30,4 +30,4 @@
 + [📎Diagrama de Estado - Aluno](https://github.com/gtamagnini/Biblioteca-FEI/wiki/UC_01-%E2%80%90-Diagrama-de-Estado)
 + [📎Diagrama de Estado - Cadastro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Cadastro)
 + [📎Diagrama de Estado - Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Livro)
-+ [📎Diagrama de Estado - Reserva](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Cadastro)
++ [📎Diagrama de Estado - Reserva](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Reserva)
