@@ -1,1 +1,1 @@
-a
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Diagrama%20de%20Estado%20-%20Empr%C3%A9stimo.jpeg)
