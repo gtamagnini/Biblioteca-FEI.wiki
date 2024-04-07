@@ -33,5 +33,5 @@
 + [📎Diagrama de Estado - Reserva](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Reserva)
 + [📎Diagrama de Estado - Funcionário](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Funcion%C3%A1rio)
 + [📎Diagrama de Estado - Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Multa)
-+ [📎Diagrama de Estado - Matrícula](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Multa)
++ [📎Diagrama de Estado - Matrícula](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Matr%C3%ADcula)
 + [📎Diagrama de Estado - Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Multa)
