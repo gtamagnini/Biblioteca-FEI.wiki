@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/Digrama%20de%20Sequ%C3%AAncia%20-%20Cadastrar%20Livro.jpeg)
+![](https://github.com/gtamagnini/Biblioteca-FEI/blob/main/Image/UC_08%20-%20Diagrama%20de%20Sequ%C3%AAncia.jpeg)
