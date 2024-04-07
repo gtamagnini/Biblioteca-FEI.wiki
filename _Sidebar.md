@@ -32,4 +32,4 @@
 + [📎Diagrama de Estado - Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Livro)
 + [📎Diagrama de Estado - Reserva](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Reserva)
 + [📎Diagrama de Estado - Funcionário](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Reserva)
-+ [📎Diagrama de Estado - Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90-Reserva)
++ [📎Diagrama de Estado - Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Multa)
