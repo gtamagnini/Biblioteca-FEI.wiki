@@ -35,3 +35,6 @@
 + [📎Diagrama de Estado - Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Multa)
 + [📎Diagrama de Estado - Matrícula](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Matr%C3%ADcula)
 + [📎Diagrama de Estado - Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Empr%C3%A9stimo)
+***
+
+   📝 Diagrama de Atividades
