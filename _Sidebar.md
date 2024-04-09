@@ -38,3 +38,6 @@
 ***
 
    📝 Diagrama de Atividades
++ [📝Diagrama de Atividades - Empréstimo](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Empr%C3%A9stimo)
++ [📝Diagrama de Atividades - Pagamento de Multa](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Empr%C3%A9stimo)
++ [📝Diagrama de Estado - Devolução](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Estado-%E2%80%90--Empr%C3%A9stimo)
