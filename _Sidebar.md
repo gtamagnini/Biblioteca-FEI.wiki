@@ -12,7 +12,7 @@
 + [🏷️Especificação UC_08 | Cadastrar Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_08)
 + [🏷️Especificação UC_09 | Devolver Livro](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Especifica%C3%A7%C3%A3o-UC_09)
 ***
-+ [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes-%E2%80%90-Crawler)
++ [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
    📑 Diagrama de Sequência 
 
